@@ -151,7 +151,7 @@ export default function Home() {
           <ShatteredText />
 
           {/* Spacer to allow scroll explosion to complete */}
-          <div className="h-[50vh]" />
+          <div className="h-[20vh]" />
 
           {/* Section 2: Birthday Message */}
           <Message />

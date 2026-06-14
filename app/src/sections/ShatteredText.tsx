@@ -83,7 +83,7 @@ export default function ShatteredText() {
       scrollTrigger: {
         trigger: container,
         start: 'top top',
-        end: '+=1500',
+        end: '+=1000',
         scrub: true,
         pin: true,
       },

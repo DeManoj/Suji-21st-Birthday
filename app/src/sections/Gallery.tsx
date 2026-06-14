@@ -101,7 +101,7 @@ function createPhotoData(): PhotoItem[] {
 
 const photos = createPhotoData()
 
-const scrollVhPerPhoto = 520
+const scrollVhPerPhoto = 416
 const entranceScroll = scrollVhPerPhoto * 0.25
 const holdScroll = scrollVhPerPhoto * 0.50
 const exitScroll = scrollVhPerPhoto * 0.25

@@ -92,7 +92,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
         ref={textRef}
         className="font-cinzel text-xs tracking-[0.4em] text-white/40 uppercase"
       >
-        Entering Luna&apos;s Universe
+        Entering Manina&apos;s Universe
       </p>
 
       {/* Progress bar */}
